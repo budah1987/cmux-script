@@ -1,0 +1,11 @@
+# workspace-specific yazi keymap
+# Prevents opening files in $EDITOR — the preview pane shows content instead.
+# Users browse directories with Enter/l and go back with h/Backspace.
+
+[manager]
+prepend_keymap = [
+  { on = ["<Enter>"], run = "enter",       desc = "Enter directory" },
+  { on = ["l"],       run = "enter",       desc = "Enter directory" },
+  { on = ["o"],       run = "enter",       desc = "Enter directory (block editor)" },
+  { on = ["O"],       run = "enter",       desc = "Enter directory (block editor)" },
+]
